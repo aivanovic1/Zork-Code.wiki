@@ -2,6 +2,12 @@ Welcome to the Zork-Code wiki!
 
 TITLE: Trials of the Executor
 
+IMPORTANT (KNOWN BUGS):
+
+-GAME REQUIRES JAVA 8, CANNOT USE JAVA 7 AND VERSIONS BELOW
+
+-There is a bug when pressing the help panel which will display red text to the console (JavaFX, the graphics software I am using, crashes when loading the HTML). This has no affect on the gameplay and is just important to keep in the back of your mind when playing through and if the bug is encountered.
+
 -BACKGROUND INFO-
 
 STORY:
@@ -47,3 +53,12 @@ If you take a look at the code, there is one file that should stand out: RoomLay
 
 GRAPHICS:
 While the code should be the most impressive part, the graphics also allow the game to be played much more differently than the original Zork. The pop-up story panels serve as a type of 'cutscene' which we see in many of today's games. It allows for dynamic storytelling and immerses the player in a way that the original Zork can't. While the graphics are great, Trials of the Executor can still be played like the regular Zork, a text game. All of the story and combat is displayed in text which means that even if you remove all of the graphics, the game is still playable. The graphics only serve as the icing on top, and should be treated as such (the base game of Zork is all there). 
+
+ENDING:
+The ending of Trials of the Executor is unique due to the alternative endings (creating different branching stories for possible sequels) and the addition of the timer which makes you act in the moment. The 'Last Minute' adds to the player's adrenaline and makes them feel the rush and frantic nature the player feels.
+
+-RESOURCES-
+
+-Google Images for the photos
+-SceneBuilder for building the JavaFX panels
+-StackOverflow for endless hints and suggestions for how to use various parts of JavaFX and how to fix certain bugs (such as multi-line printing for ListBox, multi-threading for LastMinute.java, etc.)
