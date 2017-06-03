@@ -20,6 +20,7 @@ Link to google doc of full story: https://docs.google.com/document/d/1gqXcN_xTd7
 Link to google doc of full "inspect" text: https://docs.google.com/document/d/16MqiOLU_wkj8dxEIX5AK1z6nfkUYHvfC1mITDwhp8E0/edit
 
 -PLAYING THE GAME-
+
 COMMANDS:
 There are several commands to help you play the game: direction commands, check, drop, inspect, take, and inventory. The direction commands are your movement commands (not all directions are available for all rooms so make sure to think of a mental map of the places you've already visited). 
 
