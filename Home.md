@@ -3,6 +3,7 @@ Welcome to the Zork-Code wiki!
 TITLE: Trials of the Executor
 
 -BACKGROUND INFO-
+
 STORY:
 You play as a "freelance operator" accompanied by his AI sent to investigate the mystery of the Executor, a ship sent to carry powerful and classified cargo. 
 
@@ -29,4 +30,9 @@ ENDING:
 To end the game, you must fight the final boss (The Captain), in the bridge. Once you defeat him, a one minute timer begins to signify the ship crashing into the planet. You have one minute to get to a room, and depending on whether or not you are in the right room, you will receive a different ending.
 
 -COMBAT AND STRATEGIES TO WIN-
+
 COMBAT:
+The combat in Trials of the Executor is turn-based. What this means is that you attack (by typing use plus a number next to an item in your inventory) and then the enemy attacks. Combat is complex in that there are a variety of tools you can use to help you win. There's grenades which have different abilities (for example flashbangs skip one of the opponent's turns). You can also use medicine to heal up. Weapons such as guns are powerful, but they trade off power with accuracy and ammo meaning they have a limited number of uses and a chance to miss. Once they run out of ammo, they are set to inactive and cannot be selected in combat, but will still take up space in your inventory. Melee Weapons such as knives are weaker, but always hit and don't run out. Armour is the final tool you can use which sits in your inventory and is selected when you take damage. Armour reduces the amount of damage you take, but has a durability before it becomes inactive. Every item in your inventory can be used in combat (even keys), but there isn't always a guarantee that they do something so choose wisely and don't blindly type something like 'use 5' every time, because you might be accidentally trying to kill the enemy with a key card.
+
+TIPS:
+Trials of the Executor is a slightly challenging game, but is made much easier through the collection of loot. Not all rooms have 
