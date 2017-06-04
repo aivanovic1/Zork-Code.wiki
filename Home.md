@@ -8,6 +8,9 @@ IMPORTANT (KNOWN BUGS):
 
 -There is a bug when pressing the help panel which will display red text to the console (JavaFX, the graphics software I am using, crashes when loading the HTML). This has no affect on the gameplay and is just important to keep in the back of your mind when playing through and if the bug is encountered.
 
+MILESTONES:
+I initially tracked milestones using Github, and switched over to a text file in java (called TODO.txt which you can see).
+
 -BACKGROUND INFO-
 
 STORY:
